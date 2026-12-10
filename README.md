@@ -14,8 +14,21 @@ Curious Developer, crafting fast, tactile, and accessible web experiences.
 
 ### 🔗 Links
 
-[![Website](https://img.shields.io/badge/Intense_UI-Live_Site-18181B?style=for-the-badge&logo=vercel&logoColor=white)](https://intense-ui.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dkhandelwal2)
+<span>
+<img src="https://raw.githubusercontent.com/dkhandelwal2/intense-ui/main/apps/web/public/logo-icon.png" alt="Intense UI" height="24" align="absmiddle" />
+[![Website](https://img.shields.io/badge/Intense_UI-18181B?style=for-the-badge)](https://intense-ui.vercel.app)
+</span>
+<p>
+  <a href="https://github.com/dkhandelwal2">
+    <img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub" height="20" align="absmiddle" />
+    <strong>GitHub</strong>
+  </a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:intenseui.official@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" height="20" align="absmiddle" />
+    <strong>Email</strong>
+  </a>
+</p>
 
 ---
 
