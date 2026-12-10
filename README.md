@@ -14,22 +14,12 @@ Curious Developer, crafting fast, tactile, and accessible web experiences.
 
 ### 🔗 Links
 
-<span>
-<img src="https://raw.githubusercontent.com/dkhandelwal2/intense-ui/main/apps/web/public/logo-icon.png" alt="Intense UI" height="24" align="absmiddle" />
-[![Website](https://img.shields.io/badge/Intense_UI-18181B?style=for-the-badge)](https://intense-ui.vercel.app)
-</span>
-<p>
-  <a href="https://github.com/dkhandelwal2">
-    <img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub" height="20" align="absmiddle" />
-    <strong>GitHub</strong>
-  </a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:intenseui.official@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" height="20" align="absmiddle" />
-    <strong>Email</strong>
-  </a>
-</p>
+<span><a href="https://intense-ui.vercel.app"><img src="https://raw.githubusercontent.com/dkhandelwal2/intense-ui/main/apps/web/public/logo-icon.png" alt="Intense UI" height="24" align="absmiddle" /></a> <a href="https://intense-ui.vercel.app"><img src="https://img.shields.io/badge/Intense_UI-18181B?style=for-the-badge" alt="Website" align="absmiddle" /></a></span>
+
+<span><a href="https://github.com/dkhandelwal2"><img src="https://cdn.simpleicons.org/github/ffffff" alt="github" height="24" align="absmiddle" /></a> <a href="https://github.com/dkhandelwal2"><img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge" alt="github" align="absmiddle" /></a></span>
+
+<span><a href="mailto:intenseui.official@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="email" height="24" align="absmiddle" /></a> <a href="mailto:intenseui.official@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge" alt="email" align="absmiddle" /></a></span>
 
 ---
 
-Always open to interesting ideas, collaborations, and feedback — feel free to reach out!
+🤝 Always open to interesting ideas, collaborations, and feedback — feel free to reach out! ✌🏻
