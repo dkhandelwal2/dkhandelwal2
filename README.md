@@ -16,7 +16,6 @@ Curious Developer crafting fast, tactile, and accessible web experiences.
 
 [![Website](https://img.shields.io/badge/Intense_UI-Live_Site-18181B?style=for-the-badge&logo=vercel&logoColor=white)](https://intense-ui.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-dkhandelwal2-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dkhandelwal2)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-18181B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:intenseui.official@gmail.com)
 
 ---
 
