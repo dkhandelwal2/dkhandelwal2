@@ -1,6 +1,6 @@
 ## Hi, I'm Deepak 👋
 
-Curious Developer crafting fast, tactile, and accessible web experiences.
+Curious Developer, crafting fast, tactile, and accessible web experiences.
 
 ### 🚀 Currently Building
 
